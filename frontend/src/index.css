@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #090d0c;
+  --color-surface: #101714;
+  --color-panel: #151e19;
+  --color-accent: #b5ed72;
+  --color-muted: #819187;
+  --color-line: #26332c;
+  --color-foreground: #e8eae3;
+
+  --font-sans: "Inter", Arial, sans-serif;
+  --font-display: "Space Grotesk", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+:root {
+  font-family: var(--font-sans);
+  color: var(--color-foreground);
+  background: var(--color-canvas);
+  color-scheme: dark;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+::selection {
+  background: #b5ed72;
+  color: #090d0c;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090d0c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #35483a;
+  border-radius: 10px;
+}
+
+/* AI Markdown responses */
+
+.ai-response p {
+  margin-bottom: 12px;
+}
+
+.ai-response ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin: 10px 0;
+}
+
+.ai-response ol {
+  list-style: decimal;
+  padding-left: 20px;
+  margin: 10px 0;
+}
+
+.ai-response li {
+  margin-bottom: 6px;
+}
+
+.ai-response strong {
+  color: #b5ed72;
+  font-weight: 600;
+}
+
+.ai-response h1,
+.ai-response h2,
+.ai-response h3 {
+  font-weight: 600;
+  margin: 14px 0 8px;
+}
+
+.ai-response code {
+  background: #24332a;
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #b5ed72;
+}
+
+.ai-response pre {
+  background: #090d0c;
+  padding: 12px;
+  border: 1px solid #26332c;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 12px 0;
+}
+
+.ai-response pre code {
+  background: transparent;
+  padding: 0;
+}
+
+.ai-response blockquote {
+  border-left: 2px solid #b5ed72;
+  padding-left: 12px;
+  color: #819187;
+  margin: 12px 0;
+}

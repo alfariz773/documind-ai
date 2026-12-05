@@ -1,0 +1,55 @@
+
+# Python
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Private documents and databases
+backend/uploads/
+backend/chroma_db/
+*.pdf
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+
+# AI models
+*.gguf
+*.safetensors
+*.onnx
+.ollama/
+
+# Backups and logs
+*_backup.py
+*_backup.tsx
+*_backup.ts
+*.bak
+*.log
+logs/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing
+.coverage
+coverage/
+htmlcov/
